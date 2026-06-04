@@ -2,11 +2,7 @@
 
 # ptcg pocket
 DOMAIN-SUFFIX,ddys.pro
-DOMAIN-SUFFIX,ddys.art
-DOMAIN-SUFFIX,ddys.info
-DOMAIN-SUFFIX,ddys.tv
-DOMAIN-SUFFIX,ddys.mov
-DOMAIN-SUFFIX,ddrk.me
+DOMAIN-SUFFIX,
 
 # 体育直播
 DOMAIN-SUFFIX,jrs03.com
