@@ -1,8 +1,18 @@
-# NAME: ACE
+# NAME: direct
 
 # ptcg pocket
 DOMAIN-SUFFIX,player-api-prod.app-41283.com
 
 # 体育直播
 DOMAIN-SUFFIX,jrs03.com
+DOMAIN-SUFFIX,jrs04.com
+DOMAIN-SUFFIX,jrs10.com
+DOMAIN-SUFFIX,jrs15.com
+DOMAIN-SUFFIX,jrs16.com
+DOMAIN-SUFFIX,jrs21.com
+DOMAIN-SUFFIX,jrs33.com
+DOMAIN-SUFFIX,jrs80.com
+DOMAIN-SUFFIX,jrs945.com
+DOMAIN-SUFFIX,jrskk.com
+DOMAIN-SUFFIX,jrkan66.com
 DOMAIN-SUFFIX,play.sportsteam368.com
